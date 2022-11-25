@@ -46,7 +46,7 @@ Als tweedejaars student bij FDND begeleid ik dit jaar eerste studenten bij hun o
 
 <details>
 <summary>
- Squad A
+ Squad B
 </summary>
 <br>
 
@@ -56,7 +56,7 @@ Als tweedejaars student bij FDND begeleid ik dit jaar eerste studenten bij hun o
 
 <details>
 <summary>
- Squad A
+ Squad C
 </summary>
 <br>
 
