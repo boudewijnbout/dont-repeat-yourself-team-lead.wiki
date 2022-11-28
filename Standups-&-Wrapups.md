@@ -63,36 +63,3 @@ Als tweedejaars student bij FDND begeleid ik dit jaar eerste studenten bij hun o
 **Squad C**: Tijdens mijn standup met squad c waren de studenten nog steeds bezig met de styleguide voor de vervoerregio. Zij moesten net als woensdag nog steeds beginnen met de nieuwe website voor de vervoerregio. De studenten gaven aan dat ze hier maandag aan zouden gaan beginnen. Verder hadden zij aan mij geen vragen.
 
 </details>
-
-## Maandag Standup - 28 november 2022
-
-<details>
-<summary>
- Squad A
-</summary>
-<br>
-
-**Squad A**: Tijdens mijn standup met squad a waren de studenten bezig met de nieuwe website voor de vervoerregio. Een aantal studenten hadden code vragen. Ik heb zij daarbij geholpen door ze in de juiste richting te sturen, bijvoorbeeld door gebruik te maken van CSS grid en voorbeelden te geven. Verder waren de studenten in squad a goed bezig.
-
-</details>
-
-<details>
-<summary>
- Squad B
-</summary>
-<br>
-
-**Squad B**: Tijdens mijn standup met squad b waren de studenten bezig met het maken van de nieuwe website voor de vervoerrregio. Zij hadden aan mij geen vragen en lieten aan mij hun website tot dusver zien.
-
-</details>
-
-<details>
-<summary>
- Squad C
-</summary>
-<br>
-
-**Squad C**: Tijdens mijn standup met squad c waren de studenten nog steeds bezig met de styleguide voor de vervoerregio. Zij moesten net als woensdag nog steeds beginnen met de nieuwe website voor de vervoerregio. De studenten gaven aan dat ze hier maandag aan zouden gaan beginnen. Verder hadden zij aan mij geen vragen.
-
-</details>
-
