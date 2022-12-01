@@ -86,7 +86,7 @@ Als tweedejaars student bij FDND begeleid ik dit jaar eerste studenten bij hun o
 </summary>
 <br>
 
-**Squad B**: Tijdens mijn standup met squad b waren de studenten bezig met het maken van de nieuwe website voor de vervoerrregio. Zij hadden aan mij geen vragen en lieten aan mij hun website tot dusver zien.
+**Squad B**: Tijdens mijn standup met squad b waren de studenten bezig met het maken van de nieuwe website voor de vervoerrregio. Er was en wel één student met een achterstand op het gebied van checkpoints, maar dit was naar eigen zegge onder controle. De rest van de studenten werkten zonder moeilijkheden door aan de opdracht.
 
 </details>
 
@@ -96,7 +96,7 @@ Als tweedejaars student bij FDND begeleid ik dit jaar eerste studenten bij hun o
 </summary>
 <br>
 
-**Squad C**: Tijdens mijn standup met squad c waren de studenten nog steeds bezig met de styleguide voor de vervoerregio. Zij moesten net als woensdag nog steeds beginnen met de nieuwe website voor de vervoerregio. De studenten gaven aan dat ze hier maandag aan zouden gaan beginnen. Verder hadden zij aan mij geen vragen.
+**Squad C**: Tijdens mijn standup met squad c waren een aantal studenten nog steeds bezig met de styleguide voor de vervoerregio. Ik vroeg hier woensdag nogmaals naar, gelukkig waren deze studenten nu wel begonnen met de volgende opdracht. Er was één student in het bijzonder die lekker bezig was met zijn opdracht. Hij had de klantvraag van de darkmode al geïmplementeerd en was bezig met het maken van een contactformulier. Dit is ook een klantvraag.
 
 </details>
 
